@@ -50,7 +50,7 @@ def value_of_ace(card_one, card_two):
     """
     if 'A' in [card_one, card_two]:
         return 1
-    if value_of_card(card_one)+value_of_card(card_two) <= 11:
+    if value_of_card(card_one)+value_of_card(card_two) <= 10:
         return 11
     return 1
 
