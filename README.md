@@ -1,21 +1,22 @@
 # Exercism Solved Solutions
 
-My Python solutions to Exercism practice exercises, kept in the exercise/iteration layout. Exercism-generated sync branches and their open pull requests are preserved separately; review and merge them into `main` when ready.
+This repository contains my solutions to Exercism programming exercises and a separate practice script. Solution files follow the track/exercise/iteration layout.
 
-## Python solutions on `main`
+## Solutions on `main`
 
-- [`black-jack`, iteration 1](solutions/python/black-jack/1/black_jack.py) — helpers for card values, comparing cards, blackjack hands, splitting pairs, and doubling down.
+- **Python:** armstrong-numbers, black-jack (iteration 1), bob, card-games (iterations 1-3), collatz-conjecture, darts, grains, isbn-verifier, isogram, leap, little-sisters-vocab (iterations 1-2), pangram, perfect-numbers, pig-latin, raindrops, resistor-color, resistor-color-duo, reverse-string, and triangle.
+- **C++:** hello-world.
 
-Run its tests from the repository root:
+Run the included blackjack tests from the repository root:
 
 ```bash
 python solutions/python/black-jack/1/test_black_jack.py
 ```
 
+## Exercism sync history
+
+Unique solution and iteration pull requests are merged into `main`. Duplicate pull requests were closed after confirming their solution files were already present. Exercism-generated sync branches are retained.
+
 ## Other practice
 
 [`guess_game.py`](guess_game.py) is a standalone number-guessing game, separate from the Exercism track solutions.
-
-## Layout
-
-Exercism solutions use `solutions/<track>/<exercise>/<iteration>/`.
