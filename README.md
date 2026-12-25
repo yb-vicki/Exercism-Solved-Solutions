@@ -1,6 +1,13 @@
 # Exercism Solved Solutions
 
-A collection of completed Exercism exercises and separate Python practice. The goal is to strengthen Python problem-solving, computational thinking, and algorithmic thinking through practical exercises.
+A collection of completed Exercism exercises and separate Python practice, focused on problem-solving, computational thinking, and algorithmic thinking.
+
+## Focus areas
+
+- Python fundamentals: variables, functions, and core data structures.
+- Algorithms and problem-solving: break problems down and select clear approaches.
+- Computational thinking: decompose tasks, recognize patterns, and reason through solutions.
+- Coding-interview preparation is a future focus; no interview-practice solutions are currently included.
 
 ## Repository layout
 
@@ -51,13 +58,20 @@ A collection of completed Exercism exercises and separate Python practice. The g
 
 **Exercism C++ - 1 exercise:** hello-world (iteration 1).
 
-## Running the included test
+## Running locally
 
-Run the Blackjack tests from the repository root:
+From the repository root, run the committed Blackjack tests or the standalone guessing game with Python:
 
 ```bash
 python exercism/python/black-jack/1/test_black_jack.py
+python practice/python/guessing-game/guess_game.py
 ```
+
+Blackjack is the only exercise with a test file committed here. The other Exercism solutions are generally validated with the corresponding Exercism test suite, which is not included in this repository; use the exercise's tests and instructions in your local Exercism workspace.
+
+## Updating progress
+
+Add an exercise to the progress list after completing and verifying its solution. List each exercise once, note its completed iterations, and update the exercise and iteration totals; add a separate entry for any new language.
 
 ## Other practice
 
